@@ -1,6 +1,6 @@
 # 🎓 KampusKu - Tugas 4: Halaman Admin
 Web KampusKu full-stack untuk info kampus, pendaftaran Tugas Akhir, dan halaman Admin.
-**Tim:** Sinta Soleha - Asyifah Lurianty - Annida Rahma
+**Tim:** Feby - Tami - Silvia
 **Mata Kuliah:** Pemrograman Web | **Tenggat:** 22 Desember 2026
 
 ## ✨ Fitur
